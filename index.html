@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StephFix — fix text typed in the wrong keyboard layout</title>
+<meta name="description" content="StephFix is a menu bar app for macOS that fixes text typed in the wrong keyboard layout with one tap of Option.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>StephFix</h1>
+  <p class="lead">Typed <code>ghbdtn</code> instead of <code>привет</code>? Tap <kbd>⌥</kbd> and it is fixed.</p>
+  <p>StephFix is a small menu bar app for macOS that retypes text typed in the wrong keyboard
+  layout — English and Russian or Ukrainian. It acts only when you ask, and nothing you type
+  leaves your Mac.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Type <code>ghbdtn</code>, tap <kbd>⌥</kbd> — it becomes <code>привет</code> and the keyboard switches to Russian.</li>
+    <li>Type a whole phrase in the wrong layout — only the mistyped part is fixed.</li>
+    <li>Select text and tap <kbd>⌥</kbd> — the selection is retyped in the other layout.</li>
+    <li>Tap <kbd>⌥</kbd> again — exactly what was converted is put back.</li>
+    <li>Typed <code>пРИВЕТ</code> with Caps Lock on? <kbd>⌃</kbd><kbd>⌥</kbd><kbd>Z</kbd> swaps the case.</li>
+  </ul>
+
+  <h2>Support</h2>
+  <p><strong>StephFix asks for access again after an update.</strong> In System Settings › Privacy &amp; Security,
+  open Input Monitoring and Accessibility, remove StephFix with <kbd>−</kbd>, add it again with
+  <kbd>+</kbd>, then choose “Restart StephFix” in its Permissions settings.</p>
+  <p><strong>Nothing happens when I tap ⌥.</strong> Open the StephFix menu: its status line says why —
+  paused, a missing permission, no Russian layout enabled, or secure input left on by another app.</p>
+  <p><strong>Something else?</strong> <a href="https://github.com/skerjie/stephfix/issues">Open an issue on GitHub</a>.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+
+  <hr>
+
+  <div lang="ru">
+  <h2>По-русски</h2>
+  <p>StephFix — маленькое приложение в строке меню macOS. Набрали слово или фразу не в той
+  раскладке — нажмите <kbd>⌥</kbd>, и StephFix перепечатает текст в правильной. Срабатывает только
+  по вашему нажатию, набранное никуда не отправляется.</p>
+  <p><strong>После обновления снова просит доступ.</strong> В «Системных настройках» › «Конфиденциальность и
+  безопасность» откройте «Мониторинг ввода» и «Универсальный доступ», удалите StephFix кнопкой
+  <kbd>−</kbd>, добавьте заново кнопкой <kbd>+</kbd> и нажмите «Перезапустить StephFix» в его настройках.</p>
+  <p><strong>Ничего не происходит по ⌥.</strong> Откройте меню StephFix: в строке статуса написана
+  причина — пауза, нет разрешения, не включена русская раскладка или другое приложение оставило
+  включённым защищённый ввод.</p>
+  <p><strong>Другой вопрос?</strong> <a href="https://github.com/skerjie/stephfix/issues">Создайте issue на GitHub</a>.
+  · <a href="privacy.html">Политика конфиденциальности</a></p>
+  </div>
+
+  <footer class="muted">© 2026 Andrei Palonski</footer>
+</main>
+</body>
+</html>
